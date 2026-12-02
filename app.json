@@ -1,0 +1,232 @@
+{
+  "version": "0.3",
+  "kind": "app",
+  "generatedAt": "2026-12-02T22:31:45.251Z",
+  "item": {
+    "title": "Starbucks Site Potential",
+    "subtitle": "Screen a U.S. location for market potential, demographics, and nearby-store context"
+  },
+  "map": {
+    "type": "webmap",
+    "path": "./map.json"
+  },
+  "app": {
+    "template": "nova-app",
+    "preset": "analysis",
+    "showHeader": true,
+    "theme": {
+      "mode": "dark",
+      "accent": "default",
+      "design": {
+        "schemaVersion": 1,
+        "id": "ledger",
+        "name": "Ledger",
+        "source": {
+          "kind": "built-in"
+        },
+        "sourceSha256": "966a335f92bea041a87699f9cbb2a753d1a00dcdc19c7de0e97d3ac0c127d160",
+        "guidance": "# Ledger\n\n## Overview\n\nFor apps about value and markets: real estate, retail sites, customers, sales territories, insurance and investment. The reader weighs a decision and expects polish. Quiet and expensive, like a private banking screen at dusk.\n\n## Colors\n\nDark mode is slate with soft periwinkle as the accent. Light mode is warm bone paper with a deep indigo accent, a slate header and apricot figures on it. Color is used sparingly: one accent, and warm neutrals that keep it from feeling cold.\n\n## Typography\n\nOne sans, with the app title and the figures large at a quiet medium weight. Titles are sentence case. Give money with its currency and period, and a change with its direction. Content a behavior draws inherits the page's font and size.\n\n## Layout\n\nFavor a wide, quiet side panel for comparing a small set of properties or market measures beside the map.\n\n## Elevation & Depth\n\nSoft shadows under cards. Floating panels are smoked glass: translucent with a strong blur.\n\n## Shapes\n\nLarge round corners on panels and blocks; chips stay fully round.\n\n## Components\n\n- **KPI:** two to four headline figures with currency and period: total value, average price, change on the year.\n- **List:** properties, sites or accounts, with the value as the subtitle; a ranked `chart` compares territories.\n- **Selector:** chips for a category or a level; `steps` for an ordered sequence such as dates or phases.\n- **Chart:** sorted bars to rank, a donut only for parts of one whole.\n- **Buttons:** one primary action in a panel, labeled with a short verb.\n\n## Map\n\nA dark gray basemap in dark mode and a light gray one in light mode, so graduated symbols and value classes carry the color.\n\n## Do's and Don'ts\n\n- Do state currency, period and source.\n- Do keep panels few and well spaced.\n- Don't add a second accent.\n- Don't fill the page with small cards.",
+        "tokens": {
+          "light": {
+            "background": "#f1eae3",
+            "surface": "#fffdfb",
+            "surfaceRaised": "#e9e4dd",
+            "foreground": "#151820",
+            "foregroundMuted": "#565b64",
+            "border": "#d9d5cf",
+            "accent": "#3e4999",
+            "accentHover": "#374087",
+            "accentActive": "#2f3774",
+            "accentLabel": "#ffffff",
+            "chrome": "#151820",
+            "chromeText": "#f4f1ed",
+            "chromeAccent": "#f4ba87"
+          },
+          "dark": {
+            "background": "#0e1017",
+            "surface": "#151820",
+            "surfaceRaised": "#1e212a",
+            "foreground": "#f4f1ed",
+            "foregroundMuted": "#999fa9",
+            "border": "#2a2e36",
+            "accent": "#a0b0f4",
+            "accentHover": "#abb9f5",
+            "accentActive": "#b7c3f7",
+            "accentLabel": "#0f1223"
+          },
+          "typography": {
+            "fontFamily": "\"Segoe UI\", \"Helvetica Neue\", Arial, \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+            "bodySize": 14,
+            "headingSize": 16,
+            "titleSize": 30,
+            "lineHeight": 1.5,
+            "titleWeight": 500,
+            "titleLetterSpacing": -0.022
+          },
+          "spacing": {
+            "gap": 16,
+            "padding": 16
+          },
+          "radius": 16,
+          "overlay": {
+            "opacity": 0.86,
+            "blur": 20
+          },
+          "chart": {
+            "light": [
+              "#3e4999",
+              "#aa5f04",
+              "#1f7fa2",
+              "#b4514e",
+              "#3d873f",
+              "#aa5182",
+              "#098777",
+              "#7a792a"
+            ],
+            "dark": [
+              "#a0b0f4",
+              "#cab043",
+              "#ef87d7",
+              "#92c268",
+              "#f78d9b",
+              "#48cba1",
+              "#f49665",
+              "#29d5e4"
+            ]
+          },
+          "style": {
+            "depth": "soft",
+            "figures": "display"
+          }
+        }
+      }
+    },
+    "layout": {
+      "left": {
+        "hidden": false,
+        "width": "390px",
+        "title": "Site assessment",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "text",
+            "id": "assessment-guide",
+            "content": "Search for an address or click the map to assess a candidate location. The assessment summarizes the demographic geography at that point and flags nearby mapped Starbucks locations as a competitive context signal.",
+            "format": "plain"
+          },
+          {
+            "type": "customMount",
+            "id": "site-assessment",
+            "title": "Candidate assessment"
+          }
+        ]
+      },
+      "right": {
+        "hidden": false,
+        "width": "300px",
+        "title": "Data notes",
+        "collapsed": true,
+        "blocks": [
+          {
+            "type": "text",
+            "id": "data-notes",
+            "content": "Demographics are Esri Updated Demographics (2026/2031). The Starbucks reference layer is a public, worldwide dataset dated February 2017; use it as historical context, not a current store inventory.",
+            "format": "plain"
+          }
+        ]
+      }
+    },
+    "layoutMode": "docked",
+    "widgets": [
+      {
+        "id": "site-search",
+        "type": "search",
+        "slot": "top-right",
+        "title": "Find a U.S. location",
+        "config": {}
+      },
+      {
+        "id": "site-legend",
+        "type": "legend",
+        "slot": "bottom-left",
+        "title": "Layers",
+        "config": {}
+      },
+      {
+        "id": "site-home",
+        "type": "home",
+        "slot": "top-left",
+        "title": "Reset view",
+        "config": {}
+      },
+      {
+        "id": "default-layer-list",
+        "type": "layerList",
+        "slot": "top-right",
+        "config": {}
+      },
+      {
+        "id": "default-basemap-gallery",
+        "type": "basemapGallery",
+        "slot": "top-right",
+        "config": {}
+      }
+    ],
+    "interactions": [],
+    "behaviors": [
+      {
+        "id": "site-potential-assessment",
+        "label": "Assess a clicked candidate site with 10-minute drive-time enrichment",
+        "bundlePath": "./runtime/behaviors/site-potential-assessment-322160ef17138b56.js",
+        "sourceSha256": "322160ef17138b566515bed64f60b79dba063381d007ed053a81cf45428d89a1",
+        "modulePaths": [
+          "esri/Graphic",
+          "esri/layers/GraphicsLayer",
+          "esri/portal/Portal",
+          "esri/request",
+          "esri/rest/networkService",
+          "esri/rest/serviceArea",
+          "esri/rest/support/FeatureSet",
+          "esri/rest/support/ServiceAreaParameters"
+        ],
+        "config": {
+          "tractLayerId": "1a238e40513-layer-4",
+          "starbucksLayerId": "1a238e40487-layer-2",
+          "driveMinutes": 10,
+          "geoenrichmentCollection": "KeyGlobalFacts"
+        },
+        "mounts": [
+          "site-assessment"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [
+          {
+            "id": "candidate-location-click",
+            "trigger": {
+              "type": "map-click"
+            },
+            "actionId": "assess-candidate-location"
+          }
+        ],
+        "installedAt": "2026-12-02T22:58:04.400Z"
+      }
+    ]
+  },
+  "nova": {
+    "basename": "1267792b-4c19-4e53-8706-82c88ee82e83",
+    "presentationMode": "app",
+    "ownedGraphicsLayerIds": [],
+    "origin": {
+      "portalUrl": "https://ismael.maps.arcgis.com",
+      "mapId": "output-5709b8c7-7cb1-411b-9d57-6dbb1719b86b",
+      "mapName": "New Conversation",
+      "viewMode": "2d",
+      "capturedAt": "2026-12-02T22:31:45.250Z"
+    },
+    "sourceSelection": {
+      "mode": "all"
+    },
+    "unsupportedLayers": [],
+    "degradedFeatures": []
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "kind": "arcgis-nova-deployable-app",
+  "version": "0.1",
+  "generatedAt": "2026-12-02T22:31:45.250Z",
+  "title": "Starbucks Site Potential",
+  "authMode": "oauth",
+  "entry": "index.html",
+  "sourceAppPath": "outputs/apps/2026-12-02T22-31-45-1267792b-4c19-4e53-8706-82c88ee82e83/index.html",
+  "files": {
+    "app": "app.json",
+    "map": "map.json",
+    "runtime": "app.js",
+    "auth": "standalone-auth.js"
+  },
+  "portalUrl": "https://ismael.maps.arcgis.com",
+  "appId": "KHjzWFqIzfq13mfl",
+  "deploymentUrl": "https://ismaelinredlands.github.io/starbucks-site-potential/"
+}

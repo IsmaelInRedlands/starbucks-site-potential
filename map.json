@@ -1,0 +1,119 @@
+{
+  "operationalLayers": [
+    {
+      "id": "1a238e40512-layer-3",
+      "title": "Esri Updated Demographics",
+      "layers": [
+        {
+          "id": "1a238e40513-layer-4",
+          "disablePopup": true,
+          "title": "Tract",
+          "url": "https://services8.arcgis.com/peDZJliSvYims39Q/arcgis/rest/services/USA_Latest_Esri_Demographics/FeatureServer/4",
+          "visibility": false,
+          "layerType": "ArcGISFeatureLayer"
+        },
+        {
+          "id": "1a238e40513-layer-5",
+          "disablePopup": true,
+          "title": "County",
+          "url": "https://services8.arcgis.com/peDZJliSvYims39Q/arcgis/rest/services/USA_Latest_Esri_Demographics/FeatureServer/3",
+          "visibility": false,
+          "layerType": "ArcGISFeatureLayer"
+        },
+        {
+          "id": "1a238e40514-layer-6",
+          "disablePopup": true,
+          "title": "State",
+          "url": "https://services8.arcgis.com/peDZJliSvYims39Q/arcgis/rest/services/USA_Latest_Esri_Demographics/FeatureServer/2",
+          "visibility": false,
+          "layerType": "ArcGISFeatureLayer"
+        },
+        {
+          "id": "1a238e40514-layer-7",
+          "disablePopup": true,
+          "title": "Zip Code",
+          "url": "https://services8.arcgis.com/peDZJliSvYims39Q/arcgis/rest/services/USA_Latest_Esri_Demographics/FeatureServer/1",
+          "visibility": false,
+          "layerType": "ArcGISFeatureLayer"
+        },
+        {
+          "id": "1a238e40514-layer-8",
+          "disablePopup": true,
+          "title": "USA",
+          "url": "https://services8.arcgis.com/peDZJliSvYims39Q/arcgis/rest/services/USA_Latest_Esri_Demographics/FeatureServer/0",
+          "visibility": false,
+          "layerType": "ArcGISFeatureLayer"
+        }
+      ],
+      "layerType": "GroupLayer"
+    },
+    {
+      "id": "1a238e40487-layer-2",
+      "disablePopup": true,
+      "title": "Starbucks locations (2017 reference)",
+      "url": "https://services.arcgis.com/8df8p0NlLFEShl0r/arcgis/rest/services/Starbucks_Locations_Worldwide/FeatureServer/0",
+      "visibility": true,
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "esriPMS",
+              "angle": 0,
+              "xoffset": 0,
+              "yoffset": 0,
+              "url": "https://cdn.simpleicons.org/starbucks/006241",
+              "height": 18,
+              "width": 18
+            }
+          }
+        }
+      }
+    }
+  ],
+  "baseMap": {
+    "baseMapLayers": [
+      {
+        "id": "dark-gray-base-layer",
+        "opacity": 1,
+        "title": "Dark Gray Base",
+        "visibility": true,
+        "layerType": "VectorTileLayer",
+        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/5e9b3685f4c24d8781073dd928ebda50/resources/styles/root.json"
+      },
+      {
+        "id": "dark-gray-reference-layer",
+        "opacity": 1,
+        "title": "Dark Gray Reference",
+        "visibility": true,
+        "layerType": "VectorTileLayer",
+        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/747cb7a5329c478cbe6981076cc879c5/resources/styles/root.json",
+        "isReference": true
+      }
+    ],
+    "title": "Dark Gray Canvas"
+  },
+  "authoringApp": "ArcGIS API for JavaScript",
+  "authoringAppVersion": "5.1",
+  "spatialReference": {
+    "latestWkid": 3857,
+    "wkid": 102100
+  },
+  "timeZone": "system",
+  "version": "2.37",
+  "initialState": {
+    "viewpoint": {
+      "targetGeometry": {
+        "spatialReference": {
+          "latestWkid": 3857,
+          "wkid": 102100
+        },
+        "xmin": -19942798.2498,
+        "ymin": 2144352.2558000013,
+        "xmax": -7452795.2279,
+        "ymax": 11537127.311099999
+      }
+    }
+  }
+}
